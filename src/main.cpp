@@ -236,32 +236,46 @@ LoopDetector loopDetector(3, 5);
         // 5. Vòng lặp nhập câu hỏi
         std::string input;
 
-        std::cout
-            << "AI Agent is ready. Type 'exit' to quit.\n";
+while (true) {
+    std::cout << "\nYou: ";
 
-        while (true) {
-            std::cout << "\nYou: ";
+    if (!std::getline(std::cin, input)) break;
+    if (input == "exit") break;
+    if (input.empty()) continue;
 
-            if (!std::getline(std::cin, input)) {
-                break;
-            }
+    try {
+        std::string response;
 
-            if (input == "exit") {
-                break;
-            }
+        if (input == "/image") {
+            std::string imagePath;
+            std::string prompt;
 
-            if (input.empty()) {
+            std::cout << "Image path: ";
+            std::getline(std::cin, imagePath);
+
+            std::cout << "Prompt: ";
+            std::getline(std::cin, prompt);
+
+            if (imagePath.empty() || prompt.empty()) {
+                std::cout << "Image path and prompt cannot be empty.\n";
                 continue;
             }
 
-            try {
-                std::string response = agent.run(input);
-                std::cout << "Agent: " << response << '\n';
-            }
-            catch (const std::exception& e) {
-                std::cerr << "Error: " << e.what() << '\n';
-            }
+            response = agent.run(
+                prompt,
+                std::vector<std::string>{imagePath}
+            );
         }
+        else {
+            response = agent.run(input);
+        }
+
+        std::cout << "Agent: " << response << '\n';
+    }
+    catch (const std::exception& e) {
+        std::cerr << "Error: " << e.what() << '\n';
+    }
+}
     }
     catch (const std::exception& e) {
         std::cerr << "Startup error: " << e.what() << '\n';

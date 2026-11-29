@@ -95,6 +95,29 @@ AgentLoop::AgentLoop(
       skillLoader(skillLoader),
       loopDetector(loopDetector) {
 }
+std::string AgentLoop::run(
+    const std::string& userInput,
+    const std::vector<std::string>& imagePaths,
+    StepHook stepHook
+) {
+    pendingImages.clear();
+
+    for (const auto& imagePath : imagePaths) {
+        pendingImages.push_back(
+            ImageUtils::imageToBase64(imagePath)
+        );
+    }
+
+    try {
+        std::string result = BaseAgent::run(userInput, stepHook);
+        pendingImages.clear();
+        return result;
+    }
+    catch (...) {
+        pendingImages.clear();
+        throw;
+    }
+}
 void AgentLoop::initialize(
     const std::string& userInput
 ) {
@@ -116,10 +139,11 @@ void AgentLoop::initialize(
     });
 
     // Thêm yêu cầu của người dùng
-    messages.push_back({
-        "user",
-        userInput
-    });
+   messages.push_back({
+    "user",
+    userInput,
+    pendingImages
+});
 }
 std::string AgentLoop::observe() {
     // Bắt đầu tính thời gian của vòng lặp

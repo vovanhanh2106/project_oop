@@ -1,3 +1,4 @@
+
 #pragma once
 
 #include <string>
@@ -7,6 +8,9 @@
 struct Message {
     std::string role;
     std::string content;
+
+    // Danh sách ảnh được mã hóa bằng Base64
+    std::vector<std::string> images;
 };
 
 struct LLMResponse {
@@ -27,8 +31,9 @@ public:
     virtual LLMResponse chat(
         std::span<const Message> messages
     ) = 0;
+
     virtual const std::string& getModelName() const {
-    static const std::string unknown = "unknown";
-    return unknown;
+        static const std::string unknown = "unknown";
+        return unknown;
     }
 };

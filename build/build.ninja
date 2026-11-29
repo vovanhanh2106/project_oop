@@ -252,6 +252,14 @@ build CMakeFiles/AgentCore.dir/src/benchmark/benchmark_runner.cpp.obj: CXX_COMPI
   OBJECT_FILE_DIR = CMakeFiles\AgentCore.dir\src\benchmark
   TARGET_SUPPORT_DIR = CMakeFiles\AgentCore.dir
 
+build CMakeFiles/AgentCore.dir/src/utils/image_utils.cpp.obj: CXX_COMPILER__AgentCore_unscanned_ C$:/Users/ASUS-PRO/OneDrive/Máy$ tính/ADMIN/Agent_25120054/src/utils/image_utils.cpp || cmake_object_order_depends_target_AgentCore
+  DEP_FILE = CMakeFiles\AgentCore.dir\src\utils\image_utils.cpp.obj.d
+  FLAGS = -std=c++26 -finput-charset=UTF-8 -fexec-charset=UTF-8
+  INCLUDES = -I"C:/Users/ASUS-PRO/OneDrive/Máy tính/ADMIN/Agent_25120054/src"
+  OBJECT_DIR = CMakeFiles\AgentCore.dir
+  OBJECT_FILE_DIR = CMakeFiles\AgentCore.dir\src\utils
+  TARGET_SUPPORT_DIR = CMakeFiles\AgentCore.dir
+
 
 # =============================================================================
 # Link build statements for STATIC_LIBRARY target AgentCore
@@ -260,7 +268,7 @@ build CMakeFiles/AgentCore.dir/src/benchmark/benchmark_runner.cpp.obj: CXX_COMPI
 #############################################
 # Link the static library libAgentCore.a
 
-build libAgentCore.a: CXX_STATIC_LIBRARY_LINKER__AgentCore_ CMakeFiles/AgentCore.dir/src/environment/native_environment.cpp.obj CMakeFiles/AgentCore.dir/src/environment/sandbox_environment.cpp.obj CMakeFiles/AgentCore.dir/src/client/ollama_client.cpp.obj CMakeFiles/AgentCore.dir/src/client/remote_llm_client.cpp.obj CMakeFiles/AgentCore.dir/src/tools/tool_registry.cpp.obj CMakeFiles/AgentCore.dir/src/tools/calculator_tool.cpp.obj CMakeFiles/AgentCore.dir/src/tools/file_tool.cpp.obj CMakeFiles/AgentCore.dir/src/tools/exec_tool.cpp.obj CMakeFiles/AgentCore.dir/src/tools/web_search_tool.cpp.obj CMakeFiles/AgentCore.dir/src/tools/memory_tool.cpp.obj CMakeFiles/AgentCore.dir/src/tools/datetime_tool.cpp.obj CMakeFiles/AgentCore.dir/src/tools/git_tool.cpp.obj CMakeFiles/AgentCore.dir/src/tools/json_tool.cpp.obj CMakeFiles/AgentCore.dir/src/tools/tool_factory.cpp.obj CMakeFiles/AgentCore.dir/src/tools/register_default_tools.cpp.obj CMakeFiles/AgentCore.dir/src/agent/skill_loader.cpp.obj CMakeFiles/AgentCore.dir/src/agent/loop_detector.cpp.obj CMakeFiles/AgentCore.dir/src/agent/agent_loop.cpp.obj CMakeFiles/AgentCore.dir/src/agent/base_agent.cpp.obj CMakeFiles/AgentCore.dir/src/harness/keyword_evaluator.cpp.obj CMakeFiles/AgentCore.dir/src/harness/functional_evaluator.cpp.obj CMakeFiles/AgentCore.dir/src/harness/trajectory.cpp.obj CMakeFiles/AgentCore.dir/src/harness/harness_runner.cpp.obj CMakeFiles/AgentCore.dir/src/harness/numeric_evaluator.cpp.obj CMakeFiles/AgentCore.dir/src/benchmark/benchmark_dataset.cpp.obj CMakeFiles/AgentCore.dir/src/benchmark/benchmark_runner.cpp.obj
+build libAgentCore.a: CXX_STATIC_LIBRARY_LINKER__AgentCore_ CMakeFiles/AgentCore.dir/src/environment/native_environment.cpp.obj CMakeFiles/AgentCore.dir/src/environment/sandbox_environment.cpp.obj CMakeFiles/AgentCore.dir/src/client/ollama_client.cpp.obj CMakeFiles/AgentCore.dir/src/client/remote_llm_client.cpp.obj CMakeFiles/AgentCore.dir/src/tools/tool_registry.cpp.obj CMakeFiles/AgentCore.dir/src/tools/calculator_tool.cpp.obj CMakeFiles/AgentCore.dir/src/tools/file_tool.cpp.obj CMakeFiles/AgentCore.dir/src/tools/exec_tool.cpp.obj CMakeFiles/AgentCore.dir/src/tools/web_search_tool.cpp.obj CMakeFiles/AgentCore.dir/src/tools/memory_tool.cpp.obj CMakeFiles/AgentCore.dir/src/tools/datetime_tool.cpp.obj CMakeFiles/AgentCore.dir/src/tools/git_tool.cpp.obj CMakeFiles/AgentCore.dir/src/tools/json_tool.cpp.obj CMakeFiles/AgentCore.dir/src/tools/tool_factory.cpp.obj CMakeFiles/AgentCore.dir/src/tools/register_default_tools.cpp.obj CMakeFiles/AgentCore.dir/src/agent/skill_loader.cpp.obj CMakeFiles/AgentCore.dir/src/agent/loop_detector.cpp.obj CMakeFiles/AgentCore.dir/src/agent/agent_loop.cpp.obj CMakeFiles/AgentCore.dir/src/agent/base_agent.cpp.obj CMakeFiles/AgentCore.dir/src/harness/keyword_evaluator.cpp.obj CMakeFiles/AgentCore.dir/src/harness/functional_evaluator.cpp.obj CMakeFiles/AgentCore.dir/src/harness/trajectory.cpp.obj CMakeFiles/AgentCore.dir/src/harness/harness_runner.cpp.obj CMakeFiles/AgentCore.dir/src/harness/numeric_evaluator.cpp.obj CMakeFiles/AgentCore.dir/src/benchmark/benchmark_dataset.cpp.obj CMakeFiles/AgentCore.dir/src/benchmark/benchmark_runner.cpp.obj CMakeFiles/AgentCore.dir/src/utils/image_utils.cpp.obj
   OBJECT_DIR = CMakeFiles\AgentCore.dir
   POST_BUILD = cd .
   PRE_LINK = cd .
@@ -801,6 +809,41 @@ build RegisterDefaultToolsTest.exe: CXX_EXECUTABLE_LINKER__RegisterDefaultToolsT
   TARGET_PDB = RegisterDefaultToolsTest.exe.dbg
   TARGET_SUPPORT_DIR = CMakeFiles\RegisterDefaultToolsTest.dir
 
+# =============================================================================
+# Object build statements for EXECUTABLE target OllamaMultimodalTest
+
+
+#############################################
+# Order-only phony target for OllamaMultimodalTest
+
+build cmake_object_order_depends_target_OllamaMultimodalTest: phony || cmake_object_order_depends_target_AgentCore
+
+build CMakeFiles/OllamaMultimodalTest.dir/src/tests/ollama_multimodal_test.cpp.obj: CXX_COMPILER__OllamaMultimodalTest_unscanned_ C$:/Users/ASUS-PRO/OneDrive/Máy$ tính/ADMIN/Agent_25120054/src/tests/ollama_multimodal_test.cpp || cmake_object_order_depends_target_OllamaMultimodalTest
+  DEP_FILE = CMakeFiles\OllamaMultimodalTest.dir\src\tests\ollama_multimodal_test.cpp.obj.d
+  FLAGS = -std=c++26 -finput-charset=UTF-8 -fexec-charset=UTF-8
+  INCLUDES = -I"C:/Users/ASUS-PRO/OneDrive/Máy tính/ADMIN/Agent_25120054/src"
+  OBJECT_DIR = CMakeFiles\OllamaMultimodalTest.dir
+  OBJECT_FILE_DIR = CMakeFiles\OllamaMultimodalTest.dir\src\tests
+  TARGET_SUPPORT_DIR = CMakeFiles\OllamaMultimodalTest.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target OllamaMultimodalTest
+
+
+#############################################
+# Link the executable OllamaMultimodalTest.exe
+
+build OllamaMultimodalTest.exe: CXX_EXECUTABLE_LINKER__OllamaMultimodalTest_ CMakeFiles/OllamaMultimodalTest.dir/src/tests/ollama_multimodal_test.cpp.obj | libAgentCore.a C$:/msys64/ucrt64/lib/libcurl.dll.a C$:/msys64/ucrt64/lib/libsqlite3.dll.a || libAgentCore.a
+  LINK_LIBRARIES = libAgentCore.a  C:/msys64/ucrt64/lib/libcurl.dll.a  C:/msys64/ucrt64/lib/libsqlite3.dll.a  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\OllamaMultimodalTest.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_FILE = OllamaMultimodalTest.exe
+  TARGET_IMPLIB = libOllamaMultimodalTest.dll.a
+  TARGET_PDB = OllamaMultimodalTest.exe.dbg
+  TARGET_SUPPORT_DIR = CMakeFiles\OllamaMultimodalTest.dir
+
 
 #############################################
 # Utility command for test
@@ -861,6 +904,8 @@ build JsonToolTest: phony JsonToolTest.exe
 
 build LoopDetectorTest: phony LoopDetectorTest.exe
 
+build OllamaMultimodalTest: phony OllamaMultimodalTest.exe
+
 build RegisterDefaultToolsTest: phony RegisterDefaultToolsTest.exe
 
 build ToolFactoryTest: phony ToolFactoryTest.exe
@@ -879,7 +924,7 @@ build WebSearchToolManualTest: phony WebSearchToolManualTest.exe
 #############################################
 # Folder: C:/Users/ASUS-PRO/OneDrive/Máy tính/ADMIN/Agent_25120054/build
 
-build all: phony libAgentCore.a AIAgent.exe TrajectoryTest.exe HarnessTest.exe ToolRegistryTest.exe LoopDetectorTest.exe BenchmarkTest.exe IntegrationTest.exe JsonToolTest.exe GitToolManualTest.exe WebSearchToolManualTest.exe AgentLoopErrorTest.exe CaculatorTest.exe ExecToolManualTest.exe ToolFactoryTest.exe RegisterDefaultToolsTest.exe
+build all: phony libAgentCore.a AIAgent.exe TrajectoryTest.exe HarnessTest.exe ToolRegistryTest.exe LoopDetectorTest.exe BenchmarkTest.exe IntegrationTest.exe JsonToolTest.exe GitToolManualTest.exe WebSearchToolManualTest.exe AgentLoopErrorTest.exe CaculatorTest.exe ExecToolManualTest.exe ToolFactoryTest.exe RegisterDefaultToolsTest.exe OllamaMultimodalTest.exe
 
 # =============================================================================
 # Built-in targets

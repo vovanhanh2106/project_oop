@@ -48,14 +48,25 @@ LLMResponse OllamaClient::chat(
         throw std::runtime_error("Cannot initialize CURL");
     }
 
-    json json_messages = json::array();
+    
+json json_messages = json::array();
 
-    for (const auto& message : messages) {
-        json_messages.push_back({
-            {"role", message.role},
-            {"content", message.content}
-        });
+for (const auto& message : messages) {
+
+    // Tạo message cơ bản
+    json message_json = {
+        {"role", message.role},
+        {"content", message.content}
+    };
+
+    // Nếu message có ảnh thì thêm trường images
+    if (!message.images.empty()) {
+        message_json["images"] = message.images;
     }
+
+    json_messages.push_back(message_json);
+}
+
 
     json body = {
         {"model", model},
@@ -88,7 +99,7 @@ LLMResponse OllamaClient::chat(
     );
     curl_easy_setopt(curl, CURLOPT_WRITEFUNCTION, WriteCallback);
     curl_easy_setopt(curl, CURLOPT_WRITEDATA, &response);
-    curl_easy_setopt(curl, CURLOPT_TIMEOUT, 60L);
+    curl_easy_setopt(curl, CURLOPT_TIMEOUT, 300L);
 
     CURLcode result = curl_easy_perform(curl);
 

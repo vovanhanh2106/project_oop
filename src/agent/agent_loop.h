@@ -6,7 +6,7 @@
 #include "base_agent.h"
 #include "loop_detector.h"
 #include "skill_loader.h"
-
+#include "utils/image_utils.h"
 #include <chrono>
 #include <cstddef>
 #include <string>
@@ -18,7 +18,7 @@ private:
     ToolRegistry& toolRegistry;
     SkillLoader& skillLoader;
     LoopDetector& loopDetector;
-
+    std::vector<std::string> pendingImages;
     // Trạng thái của một lần chạy Agent
     std::vector<Message> messages;
     LLMResponse lastLLMResponse;
@@ -66,7 +66,7 @@ protected:
 public:
     // Giữ tương thích với AgentLoop::StepHook cũ
     using StepHook = BaseAgent::StepHook;
-
+    using BaseAgent::run;
     AgentLoop(
         LLMClient& llm,
         ToolRegistry& toolRegistry,
@@ -76,4 +76,10 @@ public:
     );
 
     const std::string& getModelName() const;
+
+    std::string run(
+    const std::string& userInput,
+    const std::vector<std::string>& imagePaths,
+    StepHook stepHook = {}
+);
 };

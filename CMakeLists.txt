@@ -58,6 +58,9 @@ add_library(AgentCore STATIC
     # Benchmark
     src/benchmark/benchmark_dataset.cpp
     src/benchmark/benchmark_runner.cpp
+
+    #Utils
+    src/utils/image_utils.cpp
 )
 
 target_include_directories(AgentCore PUBLIC
@@ -217,6 +220,14 @@ target_link_libraries(
 add_test(
     NAME RegisterDefaultToolsTest
     COMMAND RegisterDefaultToolsTest
+)
+
+add_executable(OllamaMultimodalTest
+    src/tests/ollama_multimodal_test.cpp
+)
+
+target_link_libraries(OllamaMultimodalTest
+    PRIVATE AgentCore
 )
 # ==========================================
 # CTest
