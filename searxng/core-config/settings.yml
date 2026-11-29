@@ -1,0 +1,10 @@
+use_default_settings: true
+
+server:
+  secret_key: "7e90666ba25148768d28a235fb97ebe6"
+  bind_address: "0.0.0.0"
+
+search:
+  formats:
+    - html
+    - json
